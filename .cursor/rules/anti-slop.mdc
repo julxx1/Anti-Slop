@@ -1,0 +1,5 @@
+---
+description: Mandatory non-generic product design protocol
+alwaysApply: true
+---
+For any user-facing design task, read and follow @AGENTS.md, @rules/anti-patterns.md and @rules/quality-gates.md. Load applicable skills and document actual verification.

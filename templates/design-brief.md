@@ -1,0 +1,12 @@
+# Design brief
+- Task / audience / primary job:
+- Existing product constraints and actual content:
+- Concept / intended emotion:
+- Direction A / direction B / selected rationale:
+- Signature product-specific detail:
+- Hierarchy / layout / responsive behavior:
+- Typography / color / shape / material tokens:
+- Interaction states / motion / reduced motion:
+- Accessibility / security / performance constraints:
+- Exceptions and tradeoffs:
+- Acceptance criteria and verification plan:
